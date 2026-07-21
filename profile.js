@@ -38,12 +38,12 @@ const studentProfile = {
   */
   rpubs: [
     {
-      title: "Introduction to R",
-      url: "https://rpubs.com/"
-    },
-    {
       title: "Finding Patterns with Heatmaps",
       url: "https://rpubs.com/saige-weeks/1447189"
+    },
+    {
+      title: "TCGA Breast Cancer Clinical Data",
+      url: "https://rpubs.com/saige-weeks/1447704"
     }
   ],
 

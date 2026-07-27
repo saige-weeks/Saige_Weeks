@@ -27,7 +27,7 @@ const studentProfile = {
   */
   photo: "",
 
-  contact: "Contact information available upon request.",
+  contact: "Email: saigeweeks5@gmail.com",
 
   /*
   RPubs activities:
@@ -44,7 +44,10 @@ const studentProfile = {
     {
       title: "TCGA Breast Cancer Clinical Data",
       url: "https://rpubs.com/saige-weeks/1447704"
-    }
+    },
+    {
+      title: "Heatmaps with TCGA Breast Cancer Gene Expression Data",
+      url: "https://dream-high-rstudio.org/files/DREAM-High_2026/Week3_Gene_Expression_Heatmaps/R_DREAM-High_TCGA_Expression_Heatmaps-copy.html"
   ],
 
   /*
